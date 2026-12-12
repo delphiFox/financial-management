@@ -1,0 +1,14 @@
+# Исключаем локальные папки сборки и кэша
+target/
+build/
+
+# Исключаем служебные файлы IDE и Git
+.git/
+.gitignore
+.idea/
+*.iml
+
+# Исключаем документацию и Dockerfile
+Dockerfile*
+README.md
+docker-compose*.yml
