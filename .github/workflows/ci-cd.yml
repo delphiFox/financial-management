@@ -23,8 +23,8 @@ jobs:
 
       - name: Build
         run:  |
-          docker build -t ghcr.io/delphiFox/financial-management:2.0.0 .
-          docker push ghcr.io/delphiFox/financial-management:2.0.0
+          docker build -t ghcr.io/delphifox/financial-management:2.0.0 .
+          docker push ghcr.io/delphifox/financial-management:2.0.0
 #          docker run ghcr.io/techviewleo/hello-docker-gcr-demo:latest
 
 #  deploy-staging:
