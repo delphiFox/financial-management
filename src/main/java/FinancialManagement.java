@@ -22,7 +22,7 @@ public class FinancialManagement {
         System.out.println("[ Введите через пробел логин и пароль для авторизации или регистрации ]");
         System.out.println("[ Для завершения работы введите 'q' ]\n");
 
-        initLocalStore();
+        //initLocalStore();
 
         UserData user = null;
 
