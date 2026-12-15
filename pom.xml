@@ -43,7 +43,7 @@
                 <configuration>
                     <archive>
                         <manifest>
-                            <mainClass>ru.demch.FinancialManagement</mainClass>
+                            <mainClass>FinancialManagement</mainClass>
                         </manifest>
                     </archive>
                 </configuration>

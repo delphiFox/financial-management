@@ -1,0 +1,10 @@
+target/
+build/
+
+.git/
+.gitignore
+.idea/
+*.iml
+
+Dockerfile*
+README.md
