@@ -24,7 +24,7 @@ WORKDIR /app
 RUN addgroup -S appgroup && adduser -S appuser -G appgroup
 
 # Копирование артефакта из этапа builder с установкой прав
-COPY --from=builder --chown=appuser:appgroup /build/target/*.jar app.jar
+COPY --from=builder --chown=appuser:appgroup /build/target/financial-management*.jar app.jar
 
 USER appuser
 
