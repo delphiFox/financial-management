@@ -28,4 +28,5 @@ jobs:
         run:  |
           docker build -t ghcr.io/delphifox/financial-management:2.0.0 .
           docker push ghcr.io/delphifox/financial-management:2.0.0
+          docker rmi delphifox/financial-management:2.0.0
 #          docker run ghcr.io/techviewleo/hello-docker-gcr-demo:latest
