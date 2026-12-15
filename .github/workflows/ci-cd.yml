@@ -32,4 +32,7 @@ jobs:
       - name: Pulling
         run:  |
           docker pull ghcr.io/delphifox/financial-management:3.0.0
-#          docker run ghcr.io/techviewleo/hello-docker-gcr-demo:latest
+
+      - name: Running
+        run:  |
+          docker run ghcr.io/delphifox/financial-management:3.0.0
