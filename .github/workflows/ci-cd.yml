@@ -26,28 +26,3 @@ jobs:
           docker build -t ghcr.io/delphifox/financial-management:2.0.0 .
           docker push ghcr.io/delphifox/financial-management:2.0.0
 #          docker run ghcr.io/techviewleo/hello-docker-gcr-demo:latest
-
-#  deploy-staging:
-#    name: Deploy to Staging Environment
-#    needs: integration-test
-#    runs-on: ubuntu-latest
-#    environment:
-#      name: staging
-#      url: https://staging.example.com
-#
-#    steps:
-#      - name: Download Built Artifact
-#        uses: actions/download-artifact@v4
-#        with:
-#          name: app-release
-#          path: target/
-#
-#      - name: Execute Staging Deployment
-#        env:
-#          STAGING_KEY: ${{ secrets.STAGING_API_KEY }}
-#        run: |
-#          echo "Starting deployment to Staging..."
-#          echo "Verifying downloaded artifact:"
-#          ls -la target/
-#          echo "Authenticating with key: ${STAGING_KEY:0:3}***"
-#          echo "Deployment to Staging successfully completed!"

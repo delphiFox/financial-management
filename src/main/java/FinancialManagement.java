@@ -1,12 +1,12 @@
-import org.demch.authorize.StrategyAuthorized;
-import org.demch.exception.AuthorizedException;
-import org.demch.process.*;
-import org.demch.store.UserData;
+import ru.demch.authorize.StrategyAuthorized;
+import ru.demch.exception.AuthorizedException;
+import ru.demch.process.*;
+import ru.demch.store.UserData;
 
 import java.util.Scanner;
 
 import static java.util.Objects.requireNonNull;
-import static org.demch.store.Users.initLocalStore;
+import static ru.demch.store.Users.initLocalStore;
 
 public class FinancialManagement {
     private final static String CATEGORY_PROCESS = "1";
