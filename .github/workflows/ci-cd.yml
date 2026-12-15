@@ -27,7 +27,7 @@ jobs:
       - name: Build
         run:  |
           docker build -t financial-management:3.0.0 .
-          docker tag financial-management:3.0.0 ghcr.io/delphifox/financial-management:3.0.0 .
+          docker tag financial-management:3.0.0 ghcr.io/delphifox/financial-management:3.0.0
           docker push ghcr.io/delphifox/financial-management:3.0.0
 
       - name: Pulling
