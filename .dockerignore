@@ -7,4 +7,6 @@ build/
 *.iml
 
 Dockerfile*
+
 README.md
+Руководство пользователя.pdf
